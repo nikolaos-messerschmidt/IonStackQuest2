@@ -498,9 +498,8 @@ def main():
             print(f"\n{config_text}")
 
     if errors:
-        print("\n[!] Some symbols could not be resolved. You may need to manually")
-        print("    add them to the config or use a kernel with matching symbols.")
-        sys.exit(1)
+        print("\n[WARNING] Some symbols could not be resolved. Continuing anyway.")
+        print("    Missing keys are left out of the config.")
 
 
 if __name__ == "__main__":
